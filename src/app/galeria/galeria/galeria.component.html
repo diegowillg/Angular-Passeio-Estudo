@@ -1,0 +1,70 @@
+<!-- Filtro -->
+<form #frm="ngForm">
+  <div class="p-4 bg-white shadow">
+    <div class="max-w-3xl mx-auto">
+      <div class="flex flex-col md:flex-row items-center justify-center gap-4">
+
+        <input
+          type="text"
+          name="nomeFiltro"
+          [(ngModel)]="nomeFiltro"
+          placeholder="Pesquisar por nome ou local"
+          class="w-full md:w-80 flex-none border border-gray-400 p-2 rounded shadow-sm focus:outline-none focus:ring focus:ring-blue-400"
+        />
+
+        <select
+          id="categoria"
+          name="categoriaFiltro"
+          [(ngModel)]="categoriaFiltro"
+          class="w-full md:w-64 flex-none border border-gray-400 p-2 rounded shadow-sm focus:outline-none focus:ring focus:ring-blue-400"
+        >
+          <option [value]="-1">Todas as categorias</option>
+          <option *ngFor="let categoria of categoriasFiltro" [value]="categoria.nome">
+            {{ categoria.nome }}
+          </option>
+        </select>
+
+        <button
+          type="button"
+          (click)="filtrar()"
+          class="w-full md:w-auto flex-none bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-800"
+        >
+          Pesquisar
+        </button>
+
+      </div>
+    </div>
+  </div>
+</form>
+
+<!-- Lista de lugares -->
+<div id="lugaresList" class="p-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+  <div
+    *ngFor="let lugar of lugares"
+    class="bg-white shadow rounded overflow-hidden"
+  >
+    <img
+      [src]="lugar.urlFoto"
+      [alt]="lugar.nome"
+      class="w-full h-60 object-cover"
+    />
+
+    <div class="p-4">
+      <h2 class="text-lg font-semibold">{{ lugar.nome }}</h2>
+
+      <p class="text-gray-500 mb-2">
+        Categoria:
+        <span class="text-blue-600">{{ lugar.categoria }}</span>
+      </p>
+
+      <p class="text-gray-500">
+        Localização: {{ lugar.localizacao }}
+      </p>
+
+      <div class="mt-2 flex items-center">
+        <span class="text-yellow-500" [innerHTML]="getTotalEstrelas(lugar)"></span>
+        <span class="ml-2 text-gray-600">{{ lugar.avaliacao }}</span>
+      </div>
+    </div>
+  </div>
+</div>

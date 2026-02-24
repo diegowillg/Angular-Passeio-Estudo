@@ -1,0 +1,18 @@
+<div class="p-6 max-w-lg mx-auto bg-white shadow-lg rounded-lg mt-6">
+    <h2 class="text-2x1 font-semibold text-gray-700 mb-4">• Nova Categoria</h2>
+    <form id="categoriaform" [formGroup]="camposForm" (ngSubmit)="salvar()">
+        <div class="mb-4 ">
+            <label class="block text-gray-600 font-medium mb-2">Local</label>
+            <input type="text" id="nome" name="nome" formControlName="nome" placeholder="Ex: Restaurantes, Praias, Shopping" class="w-full p-3 border border-gray-300 rounded shadow-sm focus:ring focus:ring-blue-400" required>
+            <span class="text-red-500 text-sm" *ngIf="iscampoInvalido('nome')">Campo obrigatório</span>
+        </div>
+        <div class="mb-4 ">
+            <label class="block text-gray-600 font-medium mb-2">Descrição</label>
+            <textarea rows="4" id="descricao" name="descricao" formControlName="descricao" placeholder="Descreva a categoria" class="w-full p-3 border border-gray-300 rounded shadow-sm focus:outline-none focus:ring focus:ring-blue-400" required></textarea>
+            <span class="text-red-500 text-sm" *ngIf="iscampoInvalido('descricao')">Campo obrigatório</span>
+        </div>
+        <div>
+            <button type="submit" class="w-full bg-blue-600 text-white font-semibold p-3 shadow rounded hover:bg-blue-700 transition duration-200">Salvar Categoria</button>
+        </div>
+    </form>
+</div>

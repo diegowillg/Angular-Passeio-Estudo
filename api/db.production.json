@@ -1,0 +1,101 @@
+{
+  "categorias": [
+    {
+      "id": "1",
+      "nome": "Restaurantes",
+      "descricao": "Lugares para alimentação"
+    },
+    {
+      "id": "2",
+      "nome": "Shoppings",
+      "descricao": "Lugares para compras e passear"
+    },
+    {
+      "id": "3",
+      "nome": "Praias",
+      "descricao": "Lugares para passear"
+    },
+    {
+      "id": "4",
+      "nome": "Bares",
+      "descricao": "Lugares para beber e socializar"
+    },
+    {
+      "id": "5",
+      "nome": "Parques",
+      "descricao": "Lugares para lazer e contato com a natureza"
+    },
+    {
+      "id": "6",
+      "nome": "Museus",
+      "descricao": "Lugares para conhecer a história e cultura"
+    },
+    {
+      "id": "7",
+      "nome": "Teatros",
+      "descricao": "Lugares para assistir peças e shows"
+    },
+    {
+      "id": "8",
+      "nome": "Cinemas",
+      "descricao": "Lugares para assistir filmes"
+    },
+    {
+      "id": "9",
+      "nome": "Academias",
+      "descricao": "Lugares para praticar exercícios físicos"
+    },
+    {
+      "id": "10",
+      "nome": "Hotéis",
+      "descricao": "Lugares para hospedagem"
+    },
+    {
+      "id": "11",
+      "nome": "Pontos Turísticos",
+      "descricao": "Lugares para conhecer a cidade"
+    }
+  ],
+  "lugares": [
+    {
+      "id": "6f37",
+      "nome": "Bar do Daniel",
+      "categoria": "Bares",
+      "localizacao": "Belo Horizonte",
+      "urlFoto": "https://portalbelohorizonte.com.br/sites/default/files/arquivos/bares-com-alma/bares/bar-do-daniel/mz7_0598.jpg",
+      "avaliacao": "2"
+    },
+    {
+      "id": "56cb",
+      "nome": "Praia de Pipa",
+      "categoria": "Praias",
+      "localizacao": "Tibau do Sul",
+      "urlFoto": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/16/9d/24/9e/pipa.jpg?w=900&h=500&s=1",
+      "avaliacao": "3"
+    },
+    {
+      "id": "3535",
+      "nome": "Parque dos Dinossauros",
+      "categoria": "Museus",
+      "localizacao": "Peiropolis",
+      "urlFoto": "https://s2-g1.glbimg.com/kuTT9VXCwdFQTL6tJdUkMLJOOeU=/0x0:1280x853/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/S/K/eVIVcBSRKX2QN7v4upsw/peiro1.jpeg",
+      "avaliacao": "3"
+    },
+    {
+      "id": "87f2",
+      "nome": "Parque Ibirapuera",
+      "categoria": "Parques",
+      "localizacao": "Sao Paulo",
+      "urlFoto": "https://www.melhoresdestinos.com.br/wp-content/uploads/2019/02/passagens-aereas-sao-paulo-capa2019-04-820x430.jpg",
+      "avaliacao": "3"
+    },
+    {
+      "nome": "Geremias Bar",
+      "categoria": "Bares",
+      "localizacao": "Minas Gerais",
+      "urlFoto": "https://lh3.googleusercontent.com/p/AF1QipP5ahpdT4Ce0yfdOL5JiQkxexEBKsmLWHePt0ph=s680-w680-h510-rw",
+      "avaliacao": "4",
+      "id": "cPmgOeT"
+    }
+  ]
+}
